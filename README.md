@@ -14,7 +14,7 @@ A Claude Code skill for fixing layout bugs. You give it a screenshot of a broken
 
 - Studying for CompTIA Security+.
 - Starting a study on phishing URL classifiers. I want to test whether a model that scores well on a random train/test split still holds up on domains it has never seen.
-- Captaining an 8-person CyberPatriot team this season.
+- Captaining an 8-person CyberPatriot team. We made it to National Semifinals this season, and I was on a team that made it last year too.
 - Teaching a weekly cybersecurity class for about 10 younger students.
 
 ## Tools
