@@ -15,7 +15,7 @@ A Claude Code skill for fixing layout bugs. You give it a screenshot of a broken
 - Studying for CompTIA Security+.
 - Starting a study on whether California's 30-day data breach notice law got companies to report faster, with Washington State as the comparison.
 - Captaining an 8-person CyberPatriot team. We made it to National Semifinals this season, and I was on a team that made it last year too.
-- Teaching a weekly cybersecurity class for about 10 younger students.
+- Teaching a weekly cybersecurity class for 8 younger students.
 
 ## Tools
 
