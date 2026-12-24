@@ -5,7 +5,7 @@ I'm a high school student in Los Angeles. I got into computers through cybersecu
 ## Projects
 
 ### [frame12](https://github.com/AaravArora3835/frame12)
-A real-time detector for Wi-Fi deauthentication attacks, written in Python with Scapy. It reads 802.11 traffic and shows what it finds on a live terminal dashboard. In tests on my own network it flagged 3,017 of 3,035 frames in a targeted attack and 4,026 of 4,044 in a broadcast attack, with no false positives.
+A real-time detector for Wi-Fi deauthentication attacks, written in Python with Scapy. It reads 802.11 traffic and shows what it finds on a live terminal dashboard. In tests on my own network it flagged 3,017 of 3,035 frames in a targeted attack and 4,026 of 4,044 in a broadcast attack.
 
 ### [screenshot-to-bug](https://github.com/AaravArora3835/screenshot-to-bug)
 A Claude Code skill for fixing layout bugs. You give it a screenshot of a broken page, and Claude has to write a test that fails because of that bug before it fixes the page. Then the same test has to pass. I picked the idea and decided what it had to do, and Claude wrote pretty much all of the code.
