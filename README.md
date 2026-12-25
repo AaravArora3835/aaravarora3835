@@ -1,23 +1,26 @@
-# Hi, I'm Aarav
+<div align="center">
 
-I'm a high school student in Los Angeles. I got into computers through cybersecurity, and lately I've been pulled toward the data side of it: spotting patterns in network traffic and figuring out when a model's results can actually be trusted. I plan to study data science in college.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1200&color=E5484D&center=true&vCenter=true&width=600&lines=hey%2C+I'm+Aarav;high+school+student+in+LA;cybersecurity+%2B+data+science" alt="hey, I'm Aarav. High school student in LA, cybersecurity + data science" />
 
-## Projects
+<br><br>
 
-### [frame12](https://github.com/AaravArora3835/frame12)
-A real-time detector for Wi-Fi deauthentication attacks, written in Python with Scapy. It reads 802.11 traffic and shows what it finds on a live terminal dashboard. In tests on my own network it flagged 3,017 of 3,035 frames in a targeted attack and 4,026 of 4,044 in a broadcast attack.
+<img src="https://skillicons.dev/icons?i=py,java,linux" alt="Python, Java, Linux" />
 
-## What I'm working on
+</div>
 
-- Studying for CompTIA Security+.
-- Starting a study on whether California's 30-day data breach notice law got companies to report faster, with Washington State as the comparison.
-- Captaining an 8-person CyberPatriot team. We made it to National Semifinals this season, and I was on a team that made it last year too.
-- Teaching a weekly cybersecurity class for 8 younger students.
+### What I've built
 
-## Tools
+**[Frame 12](https://github.com/AaravArora3835/frame12)** catches Wi-Fi deauth attacks as they happen. I tested it by attacking my own network.
 
-Python, Java, Scapy, Linux, VirtualBox
+<img src="https://raw.githubusercontent.com/AaravArora3835/frame12/main/frame12-demo.gif" width="560" alt="Frame 12 dashboard turning red during an attack">
 
-## Contact
+### What I'm working on
+
+- A study on whether California's 30-day data breach notice law got companies to report faster, compared with Washington State
+- CompTIA Security+
+
+<div align="center">
 
 aaravarora3835@gmail.com
+
+</div>
